@@ -1,0 +1,22 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+venv/
+.env
+
+# datasets
+*.csv
+data/
+
+# models
+*.pkl
+*.pt
+*.pth
+*.h5
+
+# notebook outputs
+.ipynb_checkpoints/
+
+# build/cache
+build/
+dist/
